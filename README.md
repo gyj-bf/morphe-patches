@@ -4,7 +4,7 @@
 
 Russian localization, studio DSP audio panel, synced lyrics overlay, 60 FPS waveform, Glass widget, Liquid Glass tab bar with FFT visualizer, Android Auto Home, ad/tracking removal, AMOLED theme, offline downloads, sleep timer and client-side Go caching for SoundCloud (`com.soundcloud.android`).
 
-[![Add to Morphe](https://img.shields.io/badge/Add%20to%20Morphe-add%20source-FF5500?style=for-the-badge)](https://morphe.software/add-source?github=2kshoka/morphe-patches)
+[![Add to Morphe](https://img.shields.io/badge/Add%20to%20Morphe-add%20source-FF5500?style=for-the-badge)](https://morphe.software/add-source?github=gyj-bf/morphe-patches)
 
 [![Release](https://img.shields.io/github/v/release/2kshoka/morphe-patches?include_prereleases&style=flat-square&color=FF5500)](https://github.com/2kshoka/morphe-patches/releases) [![Downloads](https://img.shields.io/github/downloads/2kshoka/morphe-patches/total?style=flat-square&color=FF5500)](https://github.com/2kshoka/morphe-patches/releases) [![Build](https://img.shields.io/github/actions/workflow/status/2kshoka/morphe-patches/release.yml?style=flat-square&label=build)](https://github.com/2kshoka/morphe-patches/actions/workflows/release.yml) [![Stars](https://img.shields.io/github/stars/2kshoka/morphe-patches?style=flat-square&color=FF5500)](https://github.com/2kshoka/morphe-patches/stargazers) [![SoundCloud](https://img.shields.io/badge/SoundCloud-2026.12.04-FF5500?style=flat-square&logo=soundcloud&logoColor=white)](#target-app) [![Android](https://img.shields.io/badge/Android-10%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#target-app) [![License](https://img.shields.io/github/license/2kshoka/morphe-patches?style=flat-square)](LICENSE) [![Signed](https://img.shields.io/badge/releases-Ed25519%20signed-2EA44F?style=flat-square)](morphe-signing.pub) [![Issues](https://img.shields.io/github/issues/2kshoka/morphe-patches?style=flat-square)](https://github.com/2kshoka/morphe-patches/issues)
 
@@ -157,7 +157,7 @@ Relays only geo-blocked SoundCloud API/media requests through your own Cloudflar
 ## Install
 
 1. Install [Morphe Manager](https://morphe.software).
-2. Add this repository as a source via the **Add to Morphe** button at the top, or open **Settings → Sources** in Morphe Manager and add `https://github.com/2kshoka/morphe-patches`.
+2. Add this repository as a source via the **Add to Morphe** button at the top, or open **Settings → Sources** in Morphe Manager and add `https://github.com/gyj-bf/morphe-patches`.
 3. Get the matching SoundCloud APKM (see [Target app](#target-app)).
 4. Select SoundCloud in Morphe Manager, choose the patches you want, and run the patcher.
 
@@ -174,7 +174,7 @@ Split bundles exported from the installed app (`.apks` with `base.apk` + `split_
 ## Patch Index
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.12.0](https://github.com/2kshoka/morphe-patches/releases/tag/v1.12.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
+> **v1.13.0**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
 <details open>
 <summary>📦 SoundCloud&nbsp;&nbsp;•&nbsp;&nbsp;22 patches</summary>
 <br>

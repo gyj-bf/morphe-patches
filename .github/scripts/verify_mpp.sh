@@ -33,6 +33,7 @@ patches = data.get("patches", [])
 names = sorted(p["name"] for p in patches)
 expected = sorted([
     "AMOLED theme & colors",
+    "Bypass regional restrictions",
     "Dynamic cover theme",
     "Disable analytics",
     "Download tracks from anywhere",
@@ -57,6 +58,7 @@ expected = sorted([
 assert names == expected, f"Unexpected patch list: {names} != {expected}"
 non_default = sorted(p["name"] for p in patches if not p.get("default"))
 expected_opt_in = sorted([
+"Bypass regional restrictions",
 "Hide Cast icon",
 "Dynamic cover theme",
 "Hide Message icon",

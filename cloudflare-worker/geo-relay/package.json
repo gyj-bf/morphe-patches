@@ -1,0 +1,15 @@
+{
+  "name": "soundcloud-geo-relay",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test"
+  },
+  "cloudflare": {
+    "bindings": {
+      "RELAY_TOKEN": {
+        "description": "Shared secret sent by the patched SoundCloud app in `X-Morphe-Relay-Token`. Generate one with `openssl rand -hex 32` and paste the same value into the app's Regional relay dialog."
+      }
+    }
+  }
+}

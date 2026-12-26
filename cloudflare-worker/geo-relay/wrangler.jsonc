@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "soundcloud-geo-relay",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "placement": {
+    // Runs the Worker in the Cloudflare data center closest to AWS us-east-1.
+    // Alternatives: "aws:us-west-2", "gcp:us-east4", "azure:eastus".
+    "region": "aws:us-east-1"
+  },
+  "vars": {
+    "ALLOWED_HOSTS": "api-mobile.soundcloud.com,api-v2.soundcloud.com,api.soundcloud.com,graph.soundcloud.com,sndcdn.com,soundcloud.cloud"
+  }
+}

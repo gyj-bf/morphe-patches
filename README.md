@@ -174,7 +174,7 @@ Split bundles exported from the installed app (`.apks` with `base.apk` + `split_
 ## Patch Index
 
 <!-- PATCHES_START EXPANDED -->
-> **v1.13.0**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
+> **[v1.13.0](https://github.com/gyj-bf/morphe-patches/releases/tag/v1.13.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
 <details open>
 <summary>📦 SoundCloud&nbsp;&nbsp;•&nbsp;&nbsp;22 patches</summary>
 <br>

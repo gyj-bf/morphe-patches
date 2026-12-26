@@ -1,3 +1,9 @@
+## [1.13.0](https://github.com/gyj-bf/morphe-patches/compare/v1.12.0...v1.13.0) (2026-12-26)
+
+### ✨ New Features
+
+* add Cloudflare geo relay patch for SoundCloud ([80913f3](https://github.com/gyj-bf/morphe-patches/commit/80913f3eb12b78e783e6b2bad903c862dc0b53e6))
+
 ## [1.12.0](https://github.com/2kshoka/morphe-patches/compare/v1.11.1...v1.12.0) (2026-12-23)
 
 ### 🐛 Bug Fixes

@@ -1,0 +1,3 @@
+# Prompted as the Worker secret `RELAY_TOKEN` on the Cloudflare Deploy setup page.
+# Generate a value with: openssl rand -hex 32
+RELAY_TOKEN=replace-with-your-relay-token

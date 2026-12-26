@@ -115,6 +115,40 @@
       "options": []
     },
     {
+      "name": "Bypass regional restrictions",
+      "description": "Relays only geo-blocked SoundCloud API and media requests through your own Cloudflare Worker so tracks blocked in your region can play, while normal traffic stays direct. Requires deploying the relay Worker and configuring its URL in the in-app settings. Includes an easy ON/OFF switch and Quick Settings tile.",
+      "default": false,
+      "category": "Playback & Features",
+      "compatiblePackages": [
+        {
+          "packageName": "com.soundcloud.android",
+          "name": "SoundCloud",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": null,
+          "signatures": [
+            "aff930d671fa0a57b8c41d1678cc2a8ea717075a74e346942a140afa441339d2"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2026.12.04-release",
+              "versionCodes": {
+                "ARM64_V8A": 384070,
+                "ARMEABI_V7A": 384070,
+                "X86_64": 384070,
+                "X86": 384070
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Disable analytics",
       "description": "Stops SoundCloud's TrackingHandler from storing and dispatching analytics events. Other tracking SDKs and online services remain active.",
       "default": true,

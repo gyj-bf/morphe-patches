@@ -142,6 +142,18 @@ Hides SoundCloud's direct message / inbox icon on user/artist profile headers an
 
 ---
 
+### 18. Bypass regional restrictions `OFF`
+Relays only geo-blocked SoundCloud API/media requests through your own Cloudflare Worker so tracks blocked in your region can play.
+
+- **Selective relay**: normal traffic stays direct; only responses that indicate a geo-block (`blocked` / `policy: BLOCK` or a geo-restricted stream error) are replayed through the Worker, so normal browsing and playback do not consume Worker requests.
+- **Easy toggle**: track `⋮` menu → **Regional relay** opens the settings dialog (ON/OFF switch, Worker URL, optional relay token), and a **SoundCloud relay** Quick Settings tile toggles it with one tap. Changes apply immediately without restarting the app.
+- **Setup**: use the one-click [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/gyj-bf/morphe-patches/tree/main/cloudflare-worker/geo-relay) button, or deploy manually from [`cloudflare-worker/geo-relay`](cloudflare-worker/geo-relay/README.md) (placement defaults to `aws:us-east-1` so the egress IP is in the US), then paste the Worker URL and token into the dialog.
+
+> [!NOTE]
+> SoundCloud enforces regional availability server-side by IP address, so a client-side flag patch alone cannot unlock a blocked stream. The Worker provides an egress IP from a country where the track is available; tracks blocked in that country are still unavailable, and the Worker can be redeployed with another `placement.region`.
+
+---
+
 ## Install
 
 1. Install [Morphe Manager](https://morphe.software).
@@ -157,12 +169,14 @@ Hides SoundCloud's direct message / inbox icon on user/artist profile headers an
 
 Official SoundCloud APKM builds matching this version, build number, and signing certificate (`aff930d671fa0a57b8c41d1678cc2a8ea717075a74e346942a140afa441339d2`) are accepted.
 
+Split bundles exported from the installed app (`.apks` with `base.apk` + `split_config.*.apk`) work too when the base APK has the same package, version, version code, and signer; Morphe CLI can patch the extracted `base.apk`, and Morphe Manager accepts the split bundle as input.
+
 ## Patch Index
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.12.0](https://github.com/2kshoka/morphe-patches/releases/tag/v1.12.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;21 patches total
+> **[v1.12.0](https://github.com/2kshoka/morphe-patches/releases/tag/v1.12.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
 <details open>
-<summary>📦 SoundCloud&nbsp;&nbsp;•&nbsp;&nbsp;21 patches</summary>
+<summary>📦 SoundCloud&nbsp;&nbsp;•&nbsp;&nbsp;22 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -174,6 +188,7 @@ Official SoundCloud APKM builds matching this version, build number, and signing
 |----------|----------------| :---: |-----------|
 | [Advanced audio settings](#advanced-audio-settings) | Adds a studio audio panel to track menus with a 10-band EQ, real-time logarithmic FFT spectrum, preset carousel, independent Speed & Pitch, stereo/reverb DSP, overlapping crossfade, A-B loop with waveform handles, lossless/MP3 export, loudness normalization, enhancement chain, and A/B comparison. | ON |  |
 | [AMOLED theme & colors](#amoled-theme--colors) | Customizes dark theme backgrounds (true black AMOLED or any hex color), static accent colors, and optional Android 12+ Material You dynamic wallpaper accents. | ON | • Dark theme background color<br>• Accent color<br>• Material You accents (Android 12+) |
+| [Bypass regional restrictions](#bypass-regional-restrictions) | Relays only geo-blocked SoundCloud API and media requests through your own Cloudflare Worker so tracks blocked in your region can play, while normal traffic stays direct. Requires deploying the relay Worker and configuring its URL in the in-app settings. Includes an easy ON/OFF switch and Quick Settings tile. | OFF |  |
 | [Disable analytics](#disable-analytics) | Stops SoundCloud's TrackingHandler from storing and dispatching analytics events. Other tracking SDKs and online services remain active. | ON |  |
 | [Disable consent popup](#disable-consent-popup) | Uses SoundCloud's no-op consent controller to skip the OneTrust popup. Does not grant consent or disable tracking; select Disable analytics separately. | ON |  |
 | [Download tracks from anywhere](#download-tracks-from-anywhere) | Adds native offline download buttons to Artist Top Tracks, User Likes/Reposts, and Artist All Tracks. | ON |  |
